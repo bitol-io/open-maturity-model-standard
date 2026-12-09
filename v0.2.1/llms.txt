@@ -1,0 +1,24 @@
+# Open Maturity Model Standard
+
+> Bitol publishes open, machine-readable standards for data: the Open Data Contract Standard (ODCS), the Open Data Product Standard (ODPS), the Open Maturity Model Standard (OMMS) and the Open Observability Results Standard (OORS). Each standard is defined by a JSON Schema plus a specification.
+
+## Documentation
+
+- [Open Maturity Model Standard (OMMS)](./)
+- [Changelog: Open Maturity Model Standard (OMMS)](changelog/)
+- [Contributing: Open Maturity Model Standard (OMMS)](contributing/)
+- [Criteria](criteria/)
+- [Custom &amp; Other Properties](custom-other-properties/)
+- [Fundamentals](fundamentals/)
+- [Open Maturity Model Standard (OMMS)](home/)
+- [Levels](levels/)
+- [Policies](policies/)
+- [Examples](examples/)
+- [Full](examples/full/)
+- [Minimal](examples/minimal/)
+- [ODCS](examples/odcs-maturity-model/)
+- [ODPS](examples/odps-maturity-model/)
+
+## Optional
+
+- [Sitemap](sitemap.xml)
